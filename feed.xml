@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Brief &amp; Fluent: Daily English Podcast</title>
+    <link>https://t.me/BriefAndFluent</link>
+    <atom:link href="https://ahmedmounir-162.github.io/brief-and-fluent-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <description>Daily 6-minute English podcast covering Tech, Science, Culture, Fun, World &amp; Central Asia — with 4 B2-C1 words in context, a 4-second active recall memory check, and Say It Better fluency upgrades. Hosted by AI voices Alex and Maya, curated by Ahmed Mounir. Join us on Telegram for vocab cards, quizzes &amp; VIP Study Sheets: https://t.me/BriefAndFluent</description>
+    <itunes:author>Brief &amp; Fluent (Curated by Ahmed Mounir)</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Education">
+      <itunes:category text="Language Learning"/>
+    </itunes:category>
+    <itunes:image href="https://ahmedmounir-162.github.io/brief-and-fluent-podcast/cover.jpg"/>
+    <itunes:owner>
+      <itunes:name>Ahmed Mounir</itunes:name>
+      <itunes:email>ahmedmounir_25@yahoo.com</itunes:email>
+    </itunes:owner>
+    <item>
+      <title>Global Tech Tensions and Everyday Economics (Life, Career &amp; Trends)</title>
+      <description>[Life, Career &amp; Trends] Global Tech Tensions and Everyday Economics. Today's 4 B2-C1 words: ripple effect: a series of unforeseen consequences following an initial action | upend: to completely change, disrupt, or overturn an established order | retaliate: to respond to a hostile or competitive action with a countermeasure | choke point: a strategic bottleneck where progress or supply is easily restricted. Join our Telegram channel for daily vocab cards, interactive quizzes, and VIP Study Sheets: https://t.me/BriefAndFluent (AI-hosted educational episode curated by Ahmed Mounir.)</description>
+      <pubDate>Fri, 25 Dec 2026 21:27:34 +0000</pubDate>
+      <guid isPermaLink="false">brief-and-fluent-2026-12-26</guid>
+      <enclosure url="https://ahmedmounir-162.github.io/brief-and-fluent-podcast/episodes/ep_2026-12-26.mp3" length="2602220" type="audio/mpeg"/>
+      <itunes:duration>05:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
